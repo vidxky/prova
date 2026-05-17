@@ -1,0 +1,18 @@
+@model Academico.Models.Aluno
+@{ ViewData["Title"] = "Detalhes do Aluno"; }
+<h1>Detalhes do Aluno</h1>
+<div class="card">
+    <dl>
+        <dt>Nome</dt><dd>@Model.Nome</dd>
+        <dt>E-mail</dt><dd>@Model.Email</dd>
+        <dt>Telefone</dt><dd>@Model.Telefone</dd>
+        <dt>Endereço</dt><dd>@Model.Endereco</dd>
+        <dt>Complemento</dt><dd>@Model.Complemento</dd>
+        <dt>Bairro</dt><dd>@Model.Bairro</dd>
+        <dt>Município</dt><dd>@Model.Municipio</dd>
+        <dt>UF</dt><dd>@Model.Uf</dd>
+        <dt>CEP</dt><dd>@Model.Cep</dd>
+    </dl>
+</div>
+<a asp-action="Edit" asp-route-id="@Model.AlunoID" class="btn btn-primary">Editar</a>
+<a asp-action="Index" class="btn btn-info">Voltar</a>
